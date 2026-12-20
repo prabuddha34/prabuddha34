@@ -20,15 +20,6 @@
 
 ---
 
-### Projects
-
-| Project | What it is | Stack |
-|---|---|---|
-| [Game-Engine-](https://github.com/prabuddha34/Game-Engine-) | A game engine built from scratch, with a maze game running on it | Java |
-| [Chess-Engine-Pytorch](https://github.com/prabuddha34/Chess-Engine-Pytorch) | A chess engine built from scratch using neural networks, Minimax and Alpha-Beta pruning | Python, PyTorch |
-| [Spring-Boot-Work](https://github.com/prabuddha34/Spring-Boot-Work) | A hospital management system | Java, Spring Boot |
-| [Decentralized-voting-system](https://github.com/prabuddha34/Decentralized-voting-system) | A decentralized voting system | Solidity |
-| [PowerShell-Project](https://github.com/prabuddha34/PowerShell-Project) | A mini PowerShell-style shell | C |
 
 ### Tech stack
 
