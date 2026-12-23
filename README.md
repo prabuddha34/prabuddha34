@@ -6,8 +6,8 @@
 </p>
 
 <p align="center">
-  <a href="https://codeforces.com/profile/Praxy00001"><img src="https://img.shields.io/badge/Codeforces-1571-1F8ACB?style=flat-square&logo=codeforces&logoColor=white" alt="Codeforces 1571" /></a>
-  <a href="https://www.codechef.com/users/prax_willy"><img src="https://img.shields.io/badge/CodeChef-1612_(3★)-5B4638?style=flat-square&logo=codechef&logoColor=white" alt="CodeChef 1612" /></a>
+  <a href="https://codeforces.com/profile/Praxy00001"><img src="https://img.shields.io/badge/Codeforces-1571-1F8ACB?style=flat-square&logo=codeforces&logoColor=white" alt="Codeforces 1492" /></a>
+  <a href="https://www.codechef.com/users/prax_willy"><img src="https://img.shields.io/badge/CodeChef-1612_(3★)-5B4638?style=flat-square&logo=codechef&logoColor=white" alt="CodeChef 1648" /></a>
   <a href="https://atcoder.jp/users/praxxy000001"><img src="https://img.shields.io/badge/AtCoder-762-222222?style=flat-square" alt="AtCoder 762" /></a>
   <a href="https://leetcode.com/u/Prabuddha_Pal_2006/"><img src="https://img.shields.io/badge/LeetCode-740+_solved-FFA116?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode 740+" /></a>
 </p>
