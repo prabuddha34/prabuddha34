@@ -1,7 +1,7 @@
 <h1 align="center">Prabuddha Pal</h1>
 
 <p align="center">
-  Full-stack developer · Competitive programmer<br/>
+Systems & Backend Developer · Competitive Programmer<br/>
   I build things from scratch, from game engines to chess engines, and sharpen my problem solving every day.
 </p>
 
