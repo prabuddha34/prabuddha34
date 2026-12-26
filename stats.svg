@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="290" viewBox="0 0 480 290">
+<style>text{font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#14213d}.m{fill:#5b6478;font-size:13px}.n{font-size:22px;font-weight:600}.bg{fill:#fff;stroke:#d5dae3}@media(prefers-color-scheme:dark){text{fill:#e8ecf4}.m{fill:#98a2b8}.bg{fill:#121a2b;stroke:#2a3550}}</style>
+<rect class="bg" x=".5" y=".5" width="479" height="289" rx="10"/>
+<text x="24" y="34" class="m">prabuddha34</text>
+<text x="24" y="78" style="font-size:40px;font-weight:700">3,467</text>
+<text x="24" y="99" class="m">contributions in the last year</text>
+<text x="24" y="138" class="n">3,405</text><text x="24" y="155" class="m">Commits</text>
+<text x="176" y="138" class="n">12</text><text x="176" y="155" class="m">Pull requests</text>
+<text x="328" y="138" class="n">2</text><text x="328" y="155" class="m">Issues</text>
+<text x="24" y="188" class="n">38</text><text x="24" y="205" class="m">Stars</text>
+<text x="176" y="188" class="n">108</text><text x="176" y="205" class="m">Repos</text>
+<text x="328" y="188" class="n">23</text><text x="328" y="205" class="m">Followers</text>
+<rect x="24.00" y="220" width="168.58" height="10" fill="#427819"/>
+<rect x="192.58" y="220" width="105.99" height="10" fill="#e34c26"/>
+<rect x="298.57" y="220" width="71.30" height="10" fill="#b07219"/>
+<rect x="369.87" y="220" width="56.17" height="10" fill="#f34b7d"/>
+<rect x="426.04" y="220" width="20.61" height="10" fill="#3572A5"/>
+<rect x="446.66" y="220" width="9.34" height="10" fill="#555555"/>
+<circle cx="28" cy="248" r="4" fill="#427819"/><text x="38" y="252" class="m">Makefile 37%</text>
+<circle cx="180" cy="248" r="4" fill="#e34c26"/><text x="190" y="252" class="m">HTML 23%</text>
+<circle cx="332" cy="248" r="4" fill="#b07219"/><text x="342" y="252" class="m">Java 16%</text>
+<circle cx="28" cy="270" r="4" fill="#f34b7d"/><text x="38" y="274" class="m">C++ 12%</text>
+<circle cx="180" cy="270" r="4" fill="#3572A5"/><text x="190" y="274" class="m">Python 5%</text>
+<circle cx="332" cy="270" r="4" fill="#555555"/><text x="342" y="274" class="m">C 2%</text>
+</svg>
