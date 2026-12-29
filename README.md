@@ -37,6 +37,7 @@ Systems & Backend Developer · Competitive Programmer<br/>
 <p align="center">
   <img src="./stats.svg" alt="GitHub stats" />
 </p>
+![My GitHub streak](streak.svg)
  
 ---
  
